@@ -1,8 +1,8 @@
 # ⚡ habitBeat
 
-> **Offline-first habit tracking built with React Native, Expo, Zustand & MMKV storage.**
+**Offline-first habit tracking built with React Native, Expo, Zustand & MMKV storage.**
 
-`habitBeat` is a fast, offline-first mobile application designed to help users build consistency and maintain daily habit streaks without distraction.
+`habitBeat` is a fast, distraction-free mobile app designed to build consistency and track daily habit streaks with periodic smart nudges.
 
 ---
 
@@ -41,7 +41,7 @@
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/habitBeat.git
+git clone https://github.com/Snaehath/habitBeat.git
 cd habitBeat
 npm install
 ```
@@ -94,9 +94,3 @@ habitBeat/
 ├── types/                # TypeScript type definitions
 └── utils/                # Date helpers & streak algorithms
 ```
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
