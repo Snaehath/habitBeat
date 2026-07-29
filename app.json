@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "notification": {
-      "icon": "./assets/android-icon-monochrome.png",
+      "icon": "./assets/android-icon-notification.png",
       "color": "#6366f1"
     },
     "splash": {
